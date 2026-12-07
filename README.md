@@ -89,10 +89,11 @@ WHERE { ?TA uri:belonging_to ?Department .
 
 | name | TA | Department |
 |---|---|---|
-| Ahmed Sayed | TA1 | D1 |
-| Samah | TA2 | D1 |
-| Aya | TA3 | D1 |
-| Khaled Ashraf | TA4 | D1 |
+| Khaled Ashraf | TA1 | D1 |
+| Ahmed Sayed | TA2 | D1 |
+| Samah | TA3 | D1 |
+| Aya | TA4 | D1 |
+
 
 The same graph answers questions that span several entities. For example, here are each student's courses, with the course code and the faculty that offers it:
 
@@ -169,9 +170,9 @@ The answers come out in salience order: student (7), faculty courses (5), lectur
 
 | Question 1 pop-up | Question 5 pop-up | Results of all five questions |
 |:-:|:-:|:-:|
-| <img src="Gui%20img/1.png" alt="Question 1: department name" width="270" /> | <img src="Gui%20img/5.png" alt="Question 5: university name" width="270" /> | <img src="Gui%20img/output.png" alt="Five result windows" width="300" /> |
+| <img src="assets/1.png" alt="Question 1: department name" width="270" /> | <img src="assets/5.png" alt="Question 5: university name" width="270" /> | <img src="assets/output.png" alt="Five result windows" width="300" /> |
 
-More screenshots are in [`Gui img/`](Gui%20img/), and the project report (team, problem definition, system design and GUI) is in [`report/Project Report.pdf`](report/Project%20Report.pdf).
+More screenshots are in [`assets/`](assets/), and the project report (team, problem definition, system design and GUI) is in [`report/Project Report.pdf`](report/Project%20Report.pdf).
 
 ## 🛠️ Tech Stack
 
