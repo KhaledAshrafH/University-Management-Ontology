@@ -170,7 +170,7 @@ The answers come out in salience order: student (7), faculty courses (5), lectur
 
 | Question 1 pop-up | Question 5 pop-up | Results of all five questions |
 |:-:|:-:|:-:|
-| <img src="assets/1.png" alt="Question 1: department name" width="270" /> | <img src="assets/5.png" alt="Question 5: university name" width="270" /> | <img src="assets/output.png" alt="Five result windows" width="300" /> |
+| <img src="assets/1_.png" alt="Question 1: department name" width="270" /> | <img src="assets/5_.png" alt="Question 5: university name" width="270" /> | <img src="assets/output_.png" alt="Five result windows" width="300" /> |
 
 More screenshots are in [`assets/`](assets/), and the project report (team, problem definition, system design and GUI) is in [`report/Project Report.pdf`](report/Project%20Report.pdf).
 
