@@ -47,7 +47,7 @@ Both answer the same five **competency questions** about TAs, students, courses,
 ## 🧩 Ontology
 
 <p align="center">
-  <img src="prot%C3%A9g%C3%A9/SystemDesign.jpg" alt="Ontology graph exported from Protégé (OntoGraf)" width="90%" />
+  <img src="prot%C3%A9g%C3%A9/SystemDesign.png" alt="Ontology graph exported from Protégé (OntoGraf)" width="90%" />
 </p>
 
 Every other class is a direct subclass of `University`, except `Course_work`, which is a subclass of `Course`. The object properties link the individuals like this:
