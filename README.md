@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="University Management Ontology cover" width="100%" />
+<img src="assets/University-Management-Ontology-cover-rounded.png" alt="University Management Ontology cover" width="100%" />
 
 # University Management Ontology
 
